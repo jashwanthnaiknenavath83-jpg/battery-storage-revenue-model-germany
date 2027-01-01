@@ -21,7 +21,7 @@ Solar plants all produce at midday, so midday prices are low. Evening prices are
 For every day, the computer finds the best hours to charge and discharge (linear programming), with these rules: starts the day empty, limited power, limited storage size, 90% round-trip efficiency, and a small wear cost of 2 EUR per MWh.
 
 ## How to run
-Open `notebooks/01_battery_dispatch.ipynb` in Google Colab, click Runtime, then Run all, and choose the price file from the `data` folder when asked.
+Open `notebooks/01_battery_dispatch.ipynb` in Google Colab, click Runtime, then Run all, and choose the price file from the main folder when asked.
 
 ## Limitations
 - Day-ahead market only (no intraday, balancing or reserve markets)
